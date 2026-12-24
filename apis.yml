@@ -1,0 +1,34 @@
+aid: render-st
+name: RenderStreet
+description: 'RenderStreet is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/render-st/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-24'
+modified: '2026-12-24'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://render.st/
+- type: Documentation
+  url: https://render.st/api/v2/
+x-submission-notes: 'OWNER SUBMISSION. RenderStreet is a cloud render farm for Blender and Modo, founded
+  in 2012. Please list the RenderStreet API v2 and our hosted MCP server. Both are official, first-party
+  and self-serve. RenderStreet API v2: REST API to submit and manage render jobs on CPU or GPU servers,
+  track live progress and cost, receive signed webhooks, and get FTPS logins for uploading scenes and
+  downloading frames. Authentication uses scoped API keys, or OAuth 2.1 with PKCE for third-party apps.
+  Base URL: https://api.rende'
+x-submission-probe: 2026-12-24 root 200, invented path 200; docs-given 200 html 59902; https://api.render.st/v2
+  200 application/json 153; https://api.render.st/v2/openapi.json 200 openapi ops~28; https://render.st/api/v2/llms.txt
+  200 text/plain 33569
