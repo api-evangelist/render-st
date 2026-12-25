@@ -64,5 +64,110 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-RenderStreet is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://render.st/
+RenderStreet, operated by Render Street SRL in Romania, is a cloud render farm for Blender and Modo founded in 2012. Its in-house platform distributes CPU and GPU render jobs across public cloud infrastructure (AWS, Google Cloud, Microsoft Azure) alongside bare-metal servers, and exposes a REST API together with a hosted MCP server for programmatic job submission, live progress and cost tracking, signed webhooks, and FTPS transfer of scenes and finished frames. A Blender add-on handles one-click uploads and in-browser frame previews.
+
+**Areas:** Company · Render Farm · Rendering · Blender · Modo · Cloud Rendering · GPU · 3D Graphics · Animation · Visual Effects
+
+## RenderStreet on APIs.io
+
+Everything profiled for RenderStreet is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/render-st/](https://apis.io/providers/render-st/)** — or go straight to one of the APIs or properties below.
+
+### APIs (7)
+
+- RenderStreet Account API — The Account API from RenderStreet, for account.
+- RenderStreet Engines API — The Engines API from RenderStreet, for engines.
+- RenderStreet Files API — The Files API from RenderStreet, for files.
+- RenderStreet Jobs API — The Jobs API from RenderStreet, for jobs.
+- RenderStreet OAuth API — Sign-in for apps that work on other people's RenderStreet accounts: OAuth 2.1 authorization code flow with PKCE (S256). To use your own account, an API key…
+- RenderStreet Service API — No API key needed.
+- RenderStreet Webhooks API — The Webhooks API from RenderStreet, for webhooks.
+
+_These APIs get their own pages on APIs.io at the next catalog build, and this README is re-rendered with links when they do._
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Render St Webhooks](https://apis.io/asyncapis/render-st/render-st-webhooks/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [Account](https://apis.io/schemas/render-st/render-st-account/)
+- [Job](https://apis.io/schemas/render-st/render-st-job/)
+- [JobCreateRequest](https://apis.io/schemas/render-st/render-st-job-create-request/)
+- [OAuthClient](https://apis.io/schemas/render-st/render-st-oauth-client/)
+- [OAuthServerMetadata](https://apis.io/schemas/render-st/render-st-oauth-server-metadata/)
+- [WebhookDelivery](https://apis.io/schemas/render-st/render-st-webhook-delivery/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Render St Context](https://apis.io/jsonld/render-st/render-st-context/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [RenderStreet Openapi Overlay](https://apis.io/overlays/render-st/render-st-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [RenderStreet API Rules](https://apis.io/rules/render-st/render-st-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [RenderStreet Authentication](https://apis.io/security/render-st/render-st-authentication/)
+- [RenderStreet Domain Security](https://apis.io/security/render-st/render-st-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [RenderStreet Plans Pricing](https://apis.io/plans/render-st/render-st-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [RenderStreet Rate Limits](https://apis.io/rate-limits/render-st/render-st-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://render.st/)
+- [Documentation](https://render.st/api/v2/)
+- [API reference](https://render.st/api/v2/)
+- [Pricing](https://render.st/plans-pricing/)
+- [Sign up](https://render.st/signup/)
+- [Support](https://support.render.st/portal/en/kb)
+- [Blog](https://blog.render.st/)
+- [Terms of service](https://render.st/terms/)
+- [Privacy policy](https://render.st/privacy/)
+
+## API Evangelist rating
+
+Not yet rated. See [apis.io/providers/render-st/](https://apis.io/providers/render-st/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for RenderStreet: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/render-st/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
